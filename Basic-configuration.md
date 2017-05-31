@@ -1,3 +1,8 @@
+Install pythone dependencies:
+```
+sudo apt-get install python-dev python-pip python3-dev python3-pip
+pip3 install neovim
+```
 ```
 mkdir -p ~/.config/nvim/config
 ```
