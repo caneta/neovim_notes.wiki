@@ -12,3 +12,6 @@ Here's the list.
 * change your terminal font with a Nerd Font one, i.e. `DejaVuSansMono Nerd Font Book`
 * open Neovim and you will see icons
 * remove uncompressed directory
+
+## Deoplete:
+[Blog article with step by step howto](https://www.gregjs.com/vim/2016/neovim-deoplete-jspc-ultisnips-and-tern-a-config-for-kickass-autocompletion/)
