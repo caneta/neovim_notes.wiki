@@ -24,6 +24,7 @@ cd ctags
 ./autogen.sh
 ./configure
 make
-sudo make install
-
+sudo make install # you will get /usr/local/bin/ctags
+cd ../
+rm -fr ctags
 ```
