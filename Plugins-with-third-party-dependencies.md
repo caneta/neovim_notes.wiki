@@ -13,5 +13,17 @@ Here's the list.
 * open Neovim and you will see icons
 * remove uncompressed directory
 
-## Deoplete:
+## Deoplete
 [Blog article with step by step howto](https://www.gregjs.com/vim/2016/neovim-deoplete-jspc-ultisnips-and-tern-a-config-for-kickass-autocompletion/)
+
+## vim-gutentags
+```
+sudo apt install autotools-dev autoconf
+git clone https://github.com/universal-ctags/ctags.git
+cd ctags
+./autogen.sh
+./configure
+make
+sudo make install
+
+```
