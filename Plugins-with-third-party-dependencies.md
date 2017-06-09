@@ -35,3 +35,30 @@ npm install -g eslint eslint-plugin-react
 cd myProject
 eslint --init
 ```
+You can also write manually the .eslintrc.js file:
+```
+module.exports = {
+  'env': {
+    'browser': true,
+    'commonjs': true,
+    'es6': true,
+    'node': true
+  },
+  'extends': 'eslint:recommended',
+  'parserOptions': {
+    'ecmaFeatures': {
+      'experimentalObjectRestSpread': true,
+      'jsx': true
+    },
+    'sourceType': 'module'
+  },
+  'plugins': ['react'],
+  'rules': {
+    'strict': [2, 'global'],
+    'indent': ['error', 4],
+    'linebreak-style': ['error', 'unix'],
+    'quotes': ['error', 'single'],
+    'semi': ['error', 'always']
+  }
+};
+```
