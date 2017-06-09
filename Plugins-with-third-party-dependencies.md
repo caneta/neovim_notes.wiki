@@ -28,3 +28,8 @@ sudo make install # you will get /usr/local/bin/ctags
 cd ../
 rm -fr ctags
 ```
+
+## neomake:
+```
+npm install -g eslint
+```
