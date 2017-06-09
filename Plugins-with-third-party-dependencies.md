@@ -32,4 +32,6 @@ rm -fr ctags
 ## neomake:
 ```
 npm install -g eslint
+cd myProject
+eslint --init
 ```
