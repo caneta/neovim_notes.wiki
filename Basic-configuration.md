@@ -3,6 +3,7 @@
 ```
 sudo apt-get install python-dev python-pip python3-dev python3-pip
 pip3 install neovim
+pip3 install --upgrade neovim
 ```
 ### Install [nvm](https://github.com/creationix/nvm) and [node.js](https://nodejs.org/en/):
 ```
