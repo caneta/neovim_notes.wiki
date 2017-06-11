@@ -100,7 +100,7 @@ No configuration file is needed
 ```
 npm install -g stylelint
 ```
-
+* Inside Neovim, you can check wich maker is currently in use with `:NeomakeInfo`
 
 ## Copy Neovim configuration files from this repo
 ```
