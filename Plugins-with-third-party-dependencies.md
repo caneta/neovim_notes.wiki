@@ -31,7 +31,7 @@ cd ../
 rm -fr ctags
 ```
 
-## neomake:
+## [neomake](https://github.com/neomake/neomake)
 ```
 npm install -g eslint eslint-plugin-react
 cd myProject
