@@ -9,8 +9,7 @@ curl -fLo ~/.local/share/nvim/site/autoload/plug.vim --create-dirs \
 ```
 
 ## [vim-devicons](https://github.com/ryanoasis/vim-devicons)
-* go to the [Nerd Font project page](https://github.com/ryanoasis/nerd-fonts)
-* download the source code from [here](https://github.com/ryanoasis/nerd-fonts/releases)
+* download the Nerd Font source code from [here](https://github.com/ryanoasis/nerd-fonts/releases)
 * uncompress it
 * go into directory uncompressed
 * run `./install.sh`
