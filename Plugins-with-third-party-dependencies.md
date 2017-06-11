@@ -2,6 +2,13 @@
 In order to work, some plugin needs to have some other package installed on your sytem as a prerequisite.
 Here's the list.
 
+### Install [vim-plug](https://github.com/junegunn/vim-plug) as plugin manager
+```
+curl -fLo ~/.local/share/nvim/site/autoload/plug.vim --create-dirs \
+    https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim
+```
+
+
 ## [vim-devicons](https://github.com/ryanoasis/vim-devicons)
 * go to the [Nerd Font project page](https://github.com/ryanoasis/nerd-fonts)
 * download the source code from [here](https://github.com/ryanoasis/nerd-fonts/releases)
@@ -14,6 +21,17 @@ Here's the list.
 * remove uncompressed directory
 
 ## [Deoplete](https://github.com/Shougo/deoplete.nvim)
+### Install python dependencies:
+```
+sudo apt install python-dev python-pip python3-dev python3-pip
+pip3 install neovim
+pip3 install --upgrade neovim
+```
+### Install [nvm](https://github.com/creationix/nvm) and [node.js](https://nodejs.org/en/):
+```
+curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.2/install.sh | bash
+nvm install node
+```
 [Blog article with step by step howto](https://www.gregjs.com/vim/2016/neovim-deoplete-jspc-ultisnips-and-tern-a-config-for-kickass-autocompletion/)
 
 ## [vim-gutentags](https://github.com/ludovicchabant/vim-gutentags)
@@ -63,4 +81,16 @@ module.exports = {
     'semi': ['error', 'always']
   }
 };
+```
+## Copy Neovim configuration files from this repo
+```
+mkdir -p ~/.config/nvim/config
+cp -v init.vim ~/.config/nvim
+cp -v config/* ~/.config/nvim/config
+```
+## Run Neovim!
+You can now run neovim and perform a plugin installation:
+```
+nvim
+:PlugInstall
 ```
