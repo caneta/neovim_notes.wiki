@@ -16,7 +16,9 @@ Here's the list.
 ## [Deoplete](https://github.com/Shougo/deoplete.nvim)
 [Blog article with step by step howto](https://www.gregjs.com/vim/2016/neovim-deoplete-jspc-ultisnips-and-tern-a-config-for-kickass-autocompletion/)
 
-## vim-gutentags
+## [vim-gutentags](https://github.com/ludovicchabant/vim-gutentags)
+* Go to the [Universal Ctags](https://github.com/universal-ctags/ctags) page
+* Clone the repository and install it:
 ```
 sudo apt install autotools-dev autoconf
 git clone https://github.com/universal-ctags/ctags.git
