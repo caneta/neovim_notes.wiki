@@ -2,12 +2,11 @@
 In order to work, some plugin needs to have some other package installed on your sytem as a prerequisite.
 Here's the list.
 
-### Install [vim-plug](https://github.com/junegunn/vim-plug) as plugin manager
+## Install [vim-plug](https://github.com/junegunn/vim-plug) as plugin manager
 ```
 curl -fLo ~/.local/share/nvim/site/autoload/plug.vim --create-dirs \
     https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim
 ```
-
 
 ## [vim-devicons](https://github.com/ryanoasis/vim-devicons)
 * go to the [Nerd Font project page](https://github.com/ryanoasis/nerd-fonts)
@@ -50,6 +49,8 @@ rm -fr ctags
 ```
 
 ## [neomake](https://github.com/neomake/neomake)
+* Be sure to have installed `nvm` and `node` as described above.
+* Install JavaScript linter [eslint](http://eslint.org/)
 ```
 npm install -g eslint eslint-plugin-react
 cd myProject
