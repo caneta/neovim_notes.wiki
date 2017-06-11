@@ -8,6 +8,11 @@ curl -fLo ~/.local/share/nvim/site/autoload/plug.vim --create-dirs \
     https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim
 ```
 
+## Install [silversearcher-ag](https://github.com/ggreer/the_silver_searcher)
+```
+sudo apt install silversearcher-ag
+```
+
 ## [vim-devicons](https://github.com/ryanoasis/vim-devicons)
 * download the Nerd Font source code from [here](https://github.com/ryanoasis/nerd-fonts/releases)
 * uncompress it
