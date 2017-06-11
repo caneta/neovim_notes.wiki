@@ -54,9 +54,13 @@ rm -fr ctags
 
 ## [neomake](https://github.com/neomake/neomake)
 * Be sure to have installed `nvm` and `node` as described above.
+### For JavaScript
 * Install JavaScript linter [eslint](http://eslint.org/)
 ```
 npm install -g eslint eslint-plugin-react
+```
+* Configure it
+```
 cd myProject
 eslint --init
 ```
@@ -86,6 +90,10 @@ module.exports = {
     'semi': ['error', 'always']
   }
 };
+```
+### For css and scss files (csslint and stylelint)
+```
+npm install -g csslint stylelint
 ```
 ## Copy Neovim configuration files from this repo
 ```
