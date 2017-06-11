@@ -2,9 +2,9 @@
 In order to work, some plugin needs to have some other package installed on your sytem as a prerequisite.
 Here's the list.
 
-## vim-devicons
+## [vim-devicons](https://github.com/ryanoasis/vim-devicons)
 * go to the [Nerd Font project page](https://github.com/ryanoasis/nerd-fonts)
-* download the source code
+* download the source code from [here](https://github.com/ryanoasis/nerd-fonts/releases)
 * uncompress it
 * go into directory uncompressed
 * run `./install.sh`
@@ -13,7 +13,7 @@ Here's the list.
 * open Neovim and you will see icons
 * remove uncompressed directory
 
-## Deoplete
+## [Deoplete](https://github.com/Shougo/deoplete.nvim)
 [Blog article with step by step howto](https://www.gregjs.com/vim/2016/neovim-deoplete-jspc-ultisnips-and-tern-a-config-for-kickass-autocompletion/)
 
 ## vim-gutentags
