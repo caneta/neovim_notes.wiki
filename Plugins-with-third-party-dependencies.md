@@ -59,7 +59,7 @@ rm -fr ctags
 ```
 npm install -g eslint eslint-plugin-react
 ```
-* Configure it
+* Configure it: .eslintrc.js file needed!
 ```
 cd myProject
 eslint --init
@@ -91,10 +91,17 @@ module.exports = {
   }
 };
 ```
-### For css and scss files (csslint and stylelint)
+### For css files: [csslint](https://github.com/CSSLint/csslint)
 ```
-npm install -g csslint stylelint
+npm install -g csslint
 ```
+No configuration file is needed
+### For scss files [stylelint](https://github.com/stylelint/stylelint)
+```
+npm install -g stylelint
+```
+
+
 ## Copy Neovim configuration files from this repo
 ```
 mkdir -p ~/.config/nvim/config
