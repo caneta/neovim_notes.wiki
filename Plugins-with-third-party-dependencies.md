@@ -99,6 +99,13 @@ No configuration file is needed
 ### For scss files [stylelint](https://github.com/stylelint/stylelint)
 ```
 npm install -g stylelint
+npm install --save-dev stylelint-config-standard
+```
+At the root of your project create a file named `.stylelintrc` with the following content:
+```
+{
+  "extends": "stylelint-config-standard"
+}
 ```
 * Inside Neovim, you can check wich maker is currently in use with `:NeomakeInfo`
 
