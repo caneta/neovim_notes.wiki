@@ -71,7 +71,8 @@ module.exports = {
     'browser': true,
     'commonjs': true,
     'es6': true,
-    'node': true
+    'node': true,
+    'jquery': true
   },
   'extends': 'eslint:recommended',
   'parserOptions': {
@@ -84,7 +85,7 @@ module.exports = {
   'plugins': ['react'],
   'rules': {
     'strict': [2, 'global'],
-    'indent': ['error', 4],
+    'indent': ['error', 2],
     'linebreak-style': ['error', 'unix'],
     'quotes': ['error', 'single'],
     'semi': ['error', 'always']
