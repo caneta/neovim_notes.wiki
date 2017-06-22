@@ -74,6 +74,9 @@ module.exports = {
     'node': true,
     'jquery': true
   },
+  'globals': {
+    'Liferay': true
+  },
   'extends': 'eslint:recommended',
   'parserOptions': {
     'ecmaFeatures': {
