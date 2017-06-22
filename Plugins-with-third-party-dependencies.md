@@ -35,6 +35,22 @@ pip3 install --upgrade neovim
 curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.2/install.sh | bash
 nvm install node
 ```
+* Write a `.tern-project` file with the following content
+```
+{
+  "plugins": {
+    "es_modules": {},
+    "node": {}
+  },
+  "libs": [
+    "ecma5",
+    "ecma6",
+    "browser",
+    "jquery"
+  ],
+  "ecmaVersion": 6
+}
+```
 [Blog article with step by step howto](https://www.gregjs.com/vim/2016/neovim-deoplete-jspc-ultisnips-and-tern-a-config-for-kickass-autocompletion/)
 
 ## [vim-gutentags](https://github.com/ludovicchabant/vim-gutentags)
