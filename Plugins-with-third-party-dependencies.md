@@ -12,6 +12,12 @@ curl -fLo ~/.local/share/nvim/site/autoload/plug.vim --create-dirs \
 ```
 sudo apt install silversearcher-ag
 ```
+## Install [fzf](https://github.com/junegunn/fzf)
+Be sure to have the following inside your .bashrc:
+```
+[ -f ~/.fzf.bash ] && source ~/.fzf.bash
+export FZF_DEFAULT_COMMAND='ag --hidden --ignore .git --ignore build_gradle -g ""'
+```
 
 ## [vim-devicons](https://github.com/ryanoasis/vim-devicons)
 * download the Nerd Font source code from [here](https://github.com/ryanoasis/nerd-fonts/releases)
