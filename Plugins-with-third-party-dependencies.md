@@ -9,9 +9,8 @@ curl -fLo ~/.local/share/nvim/site/autoload/plug.vim --create-dirs \
 ```
 
 ## Install [silversearcher-ag](https://github.com/ggreer/the_silver_searcher)
-```
-sudo apt install silversearcher-ag
-```
+Install it from source to have the latest released version. Is's simple!
+
 ## Install [fzf](https://github.com/junegunn/fzf)
 Be sure to have the following inside your .bashrc:
 ```
