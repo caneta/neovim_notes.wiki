@@ -35,6 +35,12 @@ sudo apt install python-dev python-pip python3-dev python3-pip
 pip3 install neovim
 pip3 install --upgrade neovim
 ```
+### Install Ruby dependencies:
+```
+sudo apt install ruby ruby-dev
+sudo gem install neovim
+```
+
 ### Install [nvm](https://github.com/creationix/nvm) and [node.js](https://nodejs.org/en/):
 ```
 curl -o- https://raw.githubusercontent.com/creationix/nvm/v0.33.2/install.sh | bash
