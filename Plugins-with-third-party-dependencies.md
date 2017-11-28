@@ -135,7 +135,17 @@ npm install --save-dev stylelint-config-standard
 At the root of your project create a file named `.stylelintrc` with the following content:
 ```
 {
-  "extends": "stylelint-config-standard"
+  "extends": "stylelint-config-standard",
+  "rules": {
+    "at-rule-no-unknown": [
+      true,
+      {
+        "ignoreAtRules": [
+          "include"
+        ]
+      }
+    ]
+  }
 }
 ```
 * Inside Neovim, you can check wich maker is currently in use with `:NeomakeInfo`
