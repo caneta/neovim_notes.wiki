@@ -38,7 +38,7 @@ pip3 install --upgrade neovim
 ### Install Ruby dependencies:
 ```
 sudo apt install ruby ruby-dev
-sudo gem install neovim
+sudo gem install --http-proxy http://${proxy-host}:${port} neovim
 ```
 
 ### Install [nvm](https://github.com/creationix/nvm) and [node.js](https://nodejs.org/en/):
