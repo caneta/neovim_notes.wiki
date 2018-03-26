@@ -9,7 +9,11 @@ curl -fLo ~/.local/share/nvim/site/autoload/plug.vim --create-dirs \
 ```
 
 ## Install [silversearcher-ag](https://github.com/ggreer/the_silver_searcher)
-Install it from source to have the latest released version. Is's simple!
+Install it from source to have the latest released version. It's simple!
+Use an ignore file named **.agignore** in your home directory to avoid searching useless stuff:
+```
+.agignore
+```
 
 ## Install [fzf](https://github.com/junegunn/fzf)
 Be sure to have the following inside your .bashrc:
