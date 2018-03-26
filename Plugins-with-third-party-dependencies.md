@@ -84,6 +84,12 @@ sudo make install # you will get /usr/local/bin/ctags
 cd ../
 rm -fr ctags
 ```
+You can configure ctags output with a **.gutctags** file:
+```
+-R
+--languages=css,javascript,java
+--exclude=node_modules
+```
 
 ## [neomake](https://github.com/neomake/neomake)
 * Be sure to have installed `nvm` and `node` as described above.
