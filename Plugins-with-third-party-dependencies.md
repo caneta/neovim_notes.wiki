@@ -12,7 +12,9 @@ curl -fLo ~/.local/share/nvim/site/autoload/plug.vim --create-dirs \
 Install it from source to have the latest released version. It's simple!
 Use an ignore file named **.agignore** in your home directory to avoid searching useless stuff:
 ```
-.agignore
+node_modules/
+*.class
+tags
 ```
 
 ## Install [fzf](https://github.com/junegunn/fzf)
