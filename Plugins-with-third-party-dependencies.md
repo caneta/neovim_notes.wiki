@@ -174,3 +174,73 @@ You can now run neovim and perform a plugin installation:
 nvim
 :PlugInstall
 ```
+
+## Ale with eslint and prettier!
+```
+npm install -g eslint
+npm install -g prettier
+npm install -g eslint-plugin-prettier
+npm install -g eslint-config-prettier
+```
+
+* .esconfigrc.js inside Liferay Workspace
+
+```
+module.exports = {
+  env: {
+    browser: true,
+    commonjs: true,
+    es6: true,
+    node: true,
+    jquery: true
+  },
+  globals: {
+    Liferay: true,
+    Loader: true,
+    define: true,
+    require: true,
+    jQuery: true,
+    __CONFIG__: true,
+    MODULE_PATH: true,
+    svg4everybody: true
+  },
+  extends: [
+    // "eslint:recommended",
+    'prettier',
+    'prettier/react'
+  ],
+  parserOptions: {
+    ecmaVersion: 6,
+    ecmaFeatures: {
+      experimentalObjectRestSpread: true
+    },
+    sourceType: "module"
+  },
+  rules: {
+    "prettier/prettier": [
+          "error",
+          {
+            "trailingComma": "es5",
+            "singleQuote": true,
+            "printWidth": 120,
+          }
+    ],
+    strict: [2, "global"],
+    indent: ["error", 2],
+    "linebreak-style": ["error", "unix"],
+    quotes: [
+      2,
+      "single",
+      {
+        avoidEscape: true,
+        allowTemplateLiterals: true
+      }
+    ],
+    semi: ["error", "always"],
+    "no-unused-vars": ["error", { varsIgnorePattern: "__CUSTOM_CONFIG__" }]
+  },
+  plugins: [
+    'prettier'
+  ]
+};
+```
