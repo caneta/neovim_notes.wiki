@@ -205,7 +205,7 @@ module.exports = {
     svg4everybody: true
   },
   extends: [
-    // "eslint:recommended",
+    // 'eslint:recommended',
     'prettier',
     'prettier/react'
   ],
@@ -214,33 +214,31 @@ module.exports = {
     ecmaFeatures: {
       experimentalObjectRestSpread: true
     },
-    sourceType: "module"
+    sourceType: 'module'
   },
   rules: {
-    "prettier/prettier": [
-          "error",
-          {
-            "trailingComma": "es5",
-            "singleQuote": true,
-            "printWidth": 120,
-          }
+    'prettier/prettier': [
+      'error',
+      {
+        trailingComma: 'es5',
+        singleQuote: true,
+        printWidth: 120
+      }
     ],
-    strict: [2, "global"],
-    indent: ["error", 2],
-    "linebreak-style": ["error", "unix"],
+    strict: [2, 'global'],
+    indent: ['error', 2],
+    'linebreak-style': ['error', 'unix'],
     quotes: [
       2,
-      "single",
+      'single',
       {
         avoidEscape: true,
         allowTemplateLiterals: true
       }
     ],
-    semi: ["error", "always"],
-    "no-unused-vars": ["error", { varsIgnorePattern: "__CUSTOM_CONFIG__" }]
+    semi: ['error', 'always'],
+    'no-unused-vars': ['error', { varsIgnorePattern: '__CUSTOM_CONFIG__' }]
   },
-  plugins: [
-    'prettier'
-  ]
+  plugins: ['prettier']
 };
 ```
