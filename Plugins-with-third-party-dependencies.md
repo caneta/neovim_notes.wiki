@@ -183,7 +183,7 @@ npm install -g eslint-plugin-prettier
 npm install -g eslint-config-prettier
 ```
 
-* .esconfigrc.js inside Liferay Workspace
+* .eslintrc.js inside Liferay Workspace
 
 ```
 module.exports = {
