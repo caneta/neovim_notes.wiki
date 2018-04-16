@@ -90,50 +90,6 @@ You can configure ctags output with a **.gutctags** file:
 --languages=css,javascript,java
 --exclude=node_modules
 ```
-
-## [neomake](https://github.com/neomake/neomake)
-* Be sure to have installed `nvm` and `node` as described above.
-### For JavaScript
-* Install JavaScript linter [eslint](http://eslint.org/)
-```
-npm install -g eslint eslint-plugin-react
-```
-* Configure it: .eslintrc.js file needed!
-```
-cd myProject
-eslint --init
-```
-You can also write manually the .eslintrc.js file:
-```
-module.exports = {
-  'env': {
-    'browser': true,
-    'commonjs': true,
-    'es6': true,
-    'node': true,
-    'jquery': true
-  },
-  'globals': {
-    'Liferay': true
-  },
-  'extends': 'eslint:recommended',
-  'parserOptions': {
-    'ecmaFeatures': {
-      'experimentalObjectRestSpread': true,
-      'jsx': true
-    },
-    'sourceType': 'module'
-  },
-  'plugins': ['react'],
-  'rules': {
-    'strict': [2, 'global'],
-    'indent': ['error', 2],
-    'linebreak-style': ['error', 'unix'],
-    'quotes': ['error', 'single'],
-    'semi': ['error', 'always']
-  }
-};
-```
 ### For css files: [csslint](https://github.com/CSSLint/csslint)
 ```
 npm install -g csslint
@@ -175,15 +131,17 @@ nvim
 :PlugInstall
 ```
 
-## Ale with eslint and prettier!
+## [Ale](https://github.com/w0rp/ale) with [eslint](https://eslint.org/) and [prettier](https://prettier.io/)!
+* Install proper dependecies with npm (globally in this case):
 ```
-npm install -g eslint
-npm install -g prettier
-npm install -g eslint-plugin-prettier
-npm install -g eslint-config-prettier
+npm install --save-dev eslint
+npm install --save-dev prettier
+npm install --save-dev eslint-plugin-prettier
+npm install --save-dev eslint-config-prettier
+npm install --save-dev eslint-plugin-react
 ```
 
-* .eslintrc.js inside Liferay Workspace
+* **.eslintrc.js** inside Liferay Workspace (you can use also `eslint --init`)
 
 ```
 module.exports = {
