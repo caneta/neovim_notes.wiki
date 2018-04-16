@@ -90,47 +90,6 @@ You can configure ctags output with a **.gutctags** file:
 --languages=css,javascript,java
 --exclude=node_modules
 ```
-### For css files: [csslint](https://github.com/CSSLint/csslint)
-```
-npm install -g csslint
-```
-No configuration file is needed
-### For scss files [stylelint](https://github.com/stylelint/stylelint)
-```
-npm install -g stylelint
-npm install --save-dev stylelint-config-standard
-```
-At the root of your project create a file named `.stylelintrc` with the following content:
-```
-{
-  "extends": "stylelint-config-standard",
-  "rules": {
-    "at-rule-no-unknown": [
-      true,
-      {
-        "ignoreAtRules": [
-          "include"
-        ]
-      }
-    ]
-  }
-}
-```
-* Inside Neovim, you can check wich maker is currently in use with `:NeomakeInfo`
-
-## Copy Neovim configuration files from this repo
-```
-mkdir -p ~/.config/nvim/config
-cp -v init.vim ~/.config/nvim
-cp -v config/* ~/.config/nvim/config
-```
-## Run Neovim!
-You can now run neovim and perform a plugin installation:
-```
-nvim
-:PlugInstall
-```
-
 ## [Ale](https://github.com/w0rp/ale) with [eslint](https://eslint.org/) and [prettier](https://prettier.io/)!
 * Install proper dependecies with npm (globally in this case):
 ```
@@ -199,4 +158,41 @@ module.exports = {
   },
   plugins: ['prettier']
 };
+```
+
+### For css and scss files [stylelint](https://github.com/stylelint/stylelint)
+```
+npm install -g stylelint
+npm install --save-dev stylelint-config-standard
+```
+
+At the root of your project create a file named `.stylelintrc` with the following content:
+```
+{
+  "extends": "stylelint-config-standard",
+  "rules": {
+    "at-rule-no-unknown": [
+      true,
+      {
+        "ignoreAtRules": [
+          "include"
+        ]
+      }
+    ]
+  }
+}
+```
+* Inside Neovim, you can check wich maker is currently in use with `:NeomakeInfo`
+
+## Copy Neovim configuration files from this repo
+```
+mkdir -p ~/.config/nvim/config
+cp -v init.vim ~/.config/nvim
+cp -v config/* ~/.config/nvim/config
+```
+## Run Neovim!
+You can now run neovim and perform a plugin installation:
+```
+nvim
+:PlugInstall
 ```
