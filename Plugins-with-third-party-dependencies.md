@@ -23,6 +23,8 @@ Be sure to have the following inside your .bashrc:
 [ -f ~/.fzf.bash ] && source ~/.fzf.bash
 export FZF_DEFAULT_COMMAND='ag --hidden --ignore .git --ignore build_gradle -g ""'
 ```
+### FZF useful remaps
+* Check [this blog post](https://jesseleite.com/posts/2/its-dangerous-to-vim-alone-take-fzf) out!
 
 ## [vim-devicons](https://github.com/ryanoasis/vim-devicons)
 * download the Nerd Font source code from [here](https://github.com/ryanoasis/nerd-fonts/releases)
