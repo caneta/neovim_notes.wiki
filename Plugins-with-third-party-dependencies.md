@@ -40,6 +40,8 @@ export FZF_DEFAULT_COMMAND='ag --hidden --ignore .git --ignore build_gradle -g "
 ### Install python dependencies:
 ```
 sudo apt install python-dev python-pip python3-dev python3-pip
+pip install neovim
+pip install --upgrade neovim
 pip3 install neovim
 pip3 install --upgrade neovim
 ```
